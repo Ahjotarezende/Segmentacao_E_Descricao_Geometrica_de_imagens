@@ -1,0 +1,1 @@
+# Segmentacao_E_Descricao_Geometrica_de_imagens
